@@ -1,0 +1,13 @@
+Type: project
+Title: Rhine Water Level Dashboard
+Version: 0.1.0
+Depends:
+    shiny,
+    bslib,
+    httr2,
+    jsonlite,
+    leaflet,
+    dygraphs,
+    xts,
+    lubridate,
+    testthat
