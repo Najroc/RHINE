@@ -1,0 +1,18 @@
+/* Rhine Dashboard */
+
+.card-header {
+  font-weight: 600;
+}
+
+.leaflet-container {
+  border-radius: 0.375rem;
+}
+
+.sidebar h5 {
+  color: #2171b5;
+  margin-top: 0.5rem;
+}
+
+.bslib-value-box .value-box-value {
+  font-size: 2rem;
+}
